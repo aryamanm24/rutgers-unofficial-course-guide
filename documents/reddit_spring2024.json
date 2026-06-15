@@ -1,0 +1,70 @@
+{
+  "document_id": "reddit_spring2024",
+  "source": "reddit",
+  "subreddit": "rutgers",
+  "source_url": "https://reddit.com/r/rutgers",
+  "semester": "Spring 2024",
+  "posts": [
+    {
+      "title": "CS 440 AI — Vasquez vs Park, which section should I take?",
+      "body": "Registering for fall and I want to take CS 440. I'm interested in both theoretical AI and practical ML. Can anyone compare Dr. Vasquez and Prof. Park's sections?",
+      "date": "2024-04-08",
+      "score": 76,
+      "comments": [
+        {"text": "Vasquez is the obvious choice for most CS majors. Her Pacman assignments are a clever way to learn search algorithms and the class is well-paced. Park goes much more into Bayesian stats and probabilistic models which is great if that's your thing but tough if you're not a math person.", "score": 52},
+        {"text": "I had Park and I'm glad I did — I'm going into data science/ML research and his probability-heavy approach was exactly right for me. But I'm in the minority. For general CS students, take Vasquez.", "score": 38},
+        {"text": "Vasquez's final project is open-ended and you can do almost anything AI-related. I built a chess engine, my friend trained a sentiment classifier. It's the highlight of the semester.", "score": 44},
+        {"text": "Both sections use the same textbook (Russell and Norvig). The difference is Vasquez emphasizes coding and Pacman projects while Park emphasizes theory and proofs. Know yourself.", "score": 31}
+      ]
+    },
+    {
+      "title": "Did anyone else find Linear Algebra with Torres actually manageable?",
+      "body": "Everyone told me Linear Algebra was horrible. I just finished the semester with Torres and... it was actually okay? Was I lucky with the professor or is this course not as bad as the rep suggests?",
+      "date": "2024-05-05",
+      "score": 84,
+      "comments": [
+        {"text": "Torres is the outlier — she's genuinely one of the best math professors at Rutgers. Other sections of 250 can be much harder. You got lucky AND you worked hard, give yourself credit.", "score": 61},
+        {"text": "I had Fischer and it was a different experience. Not terrible but I left the class not really understanding eigenvalues intuitively. Only got that understanding from 3Blue1Brown on YouTube.", "score": 43},
+        {"text": "Torres uses a ton of visual intuition which makes the abstract stuff stick. She referenced the Netflix recommendation algorithm when explaining SVD decomposition. That reference made it click instantly for me.", "score": 37},
+        {"text": "Her take-home final component is a blessing — you can look up the theorem statements and focus on writing clear proofs. Most math finals are brutal closed-book. She's unique.", "score": 29}
+      ]
+    },
+    {
+      "title": "Internet Tech (CS 352) — Should I take Patel or Ortega?",
+      "body": "Both sections are available in the fall. I've heard Patel is more coding-heavy and Ortega is more theory. Which one is better for someone who wants to work in backend/infrastructure?",
+      "date": "2024-03-21",
+      "score": 67,
+      "comments": [
+        {"text": "For backend/infra, take Patel. Her assignments involve actually building a web server, DNS resolver, and a CDN. That's directly relevant. The final project is hard but puts real things on your resume.", "score": 49},
+        {"text": "Ortega is better if you care about understanding HOW the internet works at a protocol level. His Wireshark lab is legendary. But if you want to code things, Patel.", "score": 38},
+        {"text": "I had Patel and now work at AWS. My manager literally asked me about the CDN project during my interview. Take Patel.", "score": 55},
+        {"text": "The Patel final project is massive. Do NOT underestimate it. Three weeks minimum. That said, you learn more from her than Ortega in terms of practical skills.", "score": 32}
+      ]
+    },
+    {
+      "title": "Taking Expos with Torres — what to expect?",
+      "body": "I'm a science/tech person and not a strong writer. Got placed into the Torres section of English 101. What should I expect and how hard is it to get a good grade?",
+      "date": "2024-01-28",
+      "score": 45,
+      "comments": [
+        {"text": "Torres is great for non-writers. She teaches you a systematic approach to argumentation that science-brain people actually understand. She breaks it down like a process, not 'just be creative'.", "score": 33},
+        {"text": "Her feedback is really detailed which is intimidating at first but it's what actually improves your writing. I came in dreading essays and left actually liking argumentative writing.", "score": 28},
+        {"text": "Attend all classes and do the peer review workshops seriously. If you engage with the process you'll get at least an A-. She rewards effort and revision, not just natural writing talent.", "score": 25},
+        {"text": "Use her office hours. She'll literally help you restructure your argument before you write. She doesn't write it for you but her suggestions are specific and actionable.", "score": 22}
+      ]
+    },
+    {
+      "title": "What's the best way to prepare for OS (CS 417) before the semester starts?",
+      "body": "Got into CS 417 with Russell for next fall. I have the summer and want to prepare. What should I know or practice beforehand? I'm scared based on what I've heard.",
+      "date": "2024-04-22",
+      "score": 91,
+      "comments": [
+        {"text": "Review C from CS 214. You need to be fluent in pointer arithmetic, struct manipulation, and memory management. OS is 100% C and you won't have time to relearn basics during the semester.", "score": 68},
+        {"text": "Read the first few chapters of Operating Systems: Three Easy Pieces (OSTEP) — it's free online. Specifically the chapters on processes, virtual memory, and concurrency. You'll be ahead of the curve.", "score": 57},
+        {"text": "Find your team BEFORE the semester starts. Email Russell and ask for the team sign-up sheet early. Team chemistry determines a lot. Bad teammates = bad grade, possible failing.", "score": 51},
+        {"text": "Practice gdb and learn pthreads (POSIX threads) on your own. The synchronization part of the course trips up a lot of people. The more comfortable you are with threads the better.", "score": 44},
+        {"text": "Set up your development environment (Linux VM or WSL2) and make sure it works smoothly before day 1. You don't want to waste OS time on environment issues.", "score": 36}
+      ]
+    }
+  ]
+}

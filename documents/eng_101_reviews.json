@@ -1,0 +1,75 @@
+{
+  "document_id": "eng_101_reviews",
+  "course_code": "355:101",
+  "course_name": "Expository Writing",
+  "department": "English",
+  "source": "rmp",
+  "source_url": "https://www.ratemyprofessors.com/school/825",
+  "professors": [
+    {
+      "name": "Prof. Amanda Torres",
+      "reviews": [
+        {
+          "text": "English 101 (Expos) is required for basically everyone at Rutgers. Prof. Torres makes it genuinely interesting. Each essay prompt connects to a current social issue — we wrote about surveillance capitalism, healthcare access, and climate policy. She gives detailed line-by-line feedback on drafts. The revision process is where most of the learning happens. Light reading load, heavy writing load.",
+          "rating": 5.0,
+          "difficulty": 3.0,
+          "grade": "A",
+          "semester": "Fall 2023",
+          "date": "2023-12-14",
+          "would_take_again": true,
+          "tags": ["Detailed feedback", "Current events focus", "Heavy writing"]
+        },
+        {
+          "text": "Torres is great. She actually reads your paper and her feedback is useful. Some Expos sections feel like box-checking but hers actually teaches you to argue clearly. The final portfolio requires you to revise all 4 essays from the semester. If you dislike revision this will be annoying. But your writing will genuinely improve.",
+          "rating": 4.5,
+          "difficulty": 3.0,
+          "grade": "A-",
+          "semester": "Spring 2024",
+          "date": "2024-05-11",
+          "would_take_again": true,
+          "tags": ["Final portfolio", "Genuine improvement", "Revision-heavy"]
+        }
+      ]
+    },
+    {
+      "name": "Prof. Gregory Walsh",
+      "reviews": [
+        {
+          "text": "Expos with Prof. Walsh is the easiest version of English 101. Very chill, barely any reading. Four essays, no research required. He basically gives everyone an A if you turn things in on time and follow the rubric. Not the most intellectually stimulating class but great for a light semester filler. Attendance not taken.",
+          "rating": 3.5,
+          "difficulty": 1.0,
+          "grade": "A",
+          "semester": "Fall 2023",
+          "date": "2023-12-18",
+          "would_take_again": true,
+          "tags": ["Easy A", "No attendance", "Low effort required"]
+        },
+        {
+          "text": "Walsh just checks boxes. His feedback is generic and doesn't help you grow as a writer. If you want an actual English education find another section. If you just need the credit, he's fine. The class meets twice a week and he spends half the time doing group activities that feel like busywork.",
+          "rating": 2.5,
+          "difficulty": 1.0,
+          "grade": "A",
+          "semester": "Spring 2023",
+          "date": "2023-05-12",
+          "would_take_again": false,
+          "tags": ["No real feedback", "Busywork activities", "Credit-only class"]
+        }
+      ]
+    },
+    {
+      "name": "Dr. Maya Johnson",
+      "reviews": [
+        {
+          "text": "Dr. Johnson's Expos section focuses on research writing and argument. She assigns a lot of academic reading which some students hate but I found valuable. She's tough — her grading is more rigorous than other sections. Expect B+/A- if you put in effort. She's incredibly knowledgeable about rhetoric and clearly cares that you leave her class a better writer.",
+          "rating": 4.0,
+          "difficulty": 4.0,
+          "grade": "B+",
+          "semester": "Spring 2024",
+          "date": "2024-05-14",
+          "would_take_again": true,
+          "tags": ["Research writing", "Rigorous grading", "Rhetoric-focused"]
+        }
+      ]
+    }
+  ]
+}

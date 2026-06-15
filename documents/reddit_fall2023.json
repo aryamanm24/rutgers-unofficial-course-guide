@@ -1,0 +1,80 @@
+{
+  "document_id": "reddit_fall2023",
+  "source": "reddit",
+  "subreddit": "rutgers",
+  "source_url": "https://reddit.com/r/rutgers",
+  "semester": "Fall 2023",
+  "posts": [
+    {
+      "title": "CS 214 megathread — tips for surviving the malloc assignment",
+      "body": "I'm a few weeks into Systems Programming and the malloc assignment is destroying me. Anyone have tips? I've been staring at my segfault for 4 hours and gdb is not cooperating.",
+      "date": "2023-09-28",
+      "score": 87,
+      "comments": [
+        {"text": "Draw out your free list on paper FIRST before writing any code. I wasted 10 hours trying to code it without understanding the data structure. Visual helps a ton.", "score": 45},
+        {"text": "Use valgrind --leak-check=full from day 1. Don't wait until the end. Every time you add code, run valgrind. Fixing memory leaks at the end is a nightmare.", "score": 38},
+        {"text": "The key insight for malloc: your header struct needs to track the SIZE of the block AND whether it's free or allocated. I missed the size field initially and spent hours confused.", "score": 31},
+        {"text": "Menendez's office hours have a queue system now. Get there 20 min early or you won't get help. The TAs at the help desk are also really good for this assignment.", "score": 28}
+      ]
+    },
+    {
+      "title": "Which Calc 1 professor should I pick for spring? Dr. Kim vs Prof. Reyes?",
+      "body": "Registering for spring and I can take either Dr. Kim or Prof. Reyes for Calc 1 (Math 151). I'm an engineering student so I need a solid understanding. Which one do you recommend?",
+      "date": "2023-11-15",
+      "score": 64,
+      "comments": [
+        {"text": "Kim is the better teacher hands down. His explanations are clearer and he actually cares if you understand. Reyes is easier (more students get A's) but you might not retain as much.", "score": 41},
+        {"text": "I had Reyes and got an A but switched to Kim for Calc 2 and felt underprepared. If you care about actually learning calc for engineering, go with Kim.", "score": 35},
+        {"text": "Kim's WeBWorK assignments have some issues but he fixes them quickly when you email. Reyes uses WebAssign which is more polished. Both are good options honestly.", "score": 22},
+        {"text": "For engineering, take Kim. Engineering Calc at Rutgers is application-heavy and Kim teaches conceptual understanding better. You'll thank yourself later.", "score": 30}
+      ]
+    },
+    {
+      "title": "Is CS 417 OS worth the pain? Thinking of skipping for internships",
+      "body": "I'm a junior CS major with a decent internship offer already. Is it worth taking OS (CS 417) if I want to go into web dev / product engineering? Seems like overkill for my career path.",
+      "date": "2023-10-05",
+      "score": 112,
+      "comments": [
+        {"text": "As someone who works at Google: yes, absolutely take it. Even if you never write kernel code again, the mental model of how computers work at a low level makes you a dramatically better programmer. You'll debug production issues faster.", "score": 78},
+        {"text": "I skipped it and regretted it during Amazon interviews. They asked a question about virtual memory paging and I bombed it. CS 417 covers exactly that stuff.", "score": 56},
+        {"text": "Take it during a light semester. Don't pair it with any other hard course. I took it with 417 + 344 and nearly dropped out. It's manageable when it's your main focus.", "score": 44},
+        {"text": "The friendships you make in 417 are real. Everyone is suffering together. My team from OS is still my best friend group at Rutgers. Unexpected benefit.", "score": 41}
+      ]
+    },
+    {
+      "title": "Honest review of CS 111 with Dr. Chen vs Prof. Webb — which section?",
+      "body": "Incoming freshman, placed out of intro programming but need to take 111 for the CS major. I've heard mixed things about both professors. Real reviews please, not just 'she's great!'",
+      "date": "2023-08-25",
+      "score": 95,
+      "comments": [
+        {"text": "Chen is warmer and more supportive. Webb is stricter but you learn more industry-relevant practices (GitHub, code reviews). If you have any anxiety about CS, take Chen. If you want to be challenged, take Webb.", "score": 62},
+        {"text": "I had Webb and it was the right choice for me. He teaches you to write clean code from day 1 which pays off later. His GitHub workflow assignment is basically exactly how real software teams work.", "score": 47},
+        {"text": "Chen gave me the confidence I needed to stay in CS. Coming in with no background, I almost switched majors in week 3. Her patience and encouragement kept me going. Now I have a 3.7 GPA in CS. Take her first if you're new to coding.", "score": 55},
+        {"text": "Webb's exams have a programming component on Codio (in-browser IDE). Very stressful but it prepares you for technical interviews better than paper coding. Just a heads up.", "score": 33}
+      ]
+    },
+    {
+      "title": "Physics 201 tips — Dr. Miller midterm survival guide",
+      "body": "Midterm is next week and I'm freaking out. Miller's lectures make sense but his exam questions feel like completely different problems. What am I missing?",
+      "date": "2023-10-18",
+      "score": 73,
+      "comments": [
+        {"text": "Miller's exams require APPLICATION not just memorization. Do every single practice exam on Sakai. Not just read them — actually do them without looking at solutions first. Then check. Rinse and repeat.", "score": 52},
+        {"text": "The curve on Miller's exams usually brings a 55 to a B-. Don't panic if you finish and think you bombed it. Most people feel the same way. Just make sure you showed your work fully.", "score": 43},
+        {"text": "Recitation is where you learn to solve problems like Miller's exams. If you've been skipping recitation, stop. The TA worked through exam-style problems that were EXACTLY on the midterm.", "score": 38},
+        {"text": "I switched to Dr. Sharma's section after failing Miller's midterm (she had a spot open). Night and day difference. Sharma's exams are still hard but feel more connected to what she teaches.", "score": 29}
+      ]
+    },
+    {
+      "title": "Is Econ 101 with Dr. Walsh actually an easy A? Needs to fit in my schedule",
+      "body": "I need one more core class and Econ 101 fits my schedule. I keep hearing Walsh is easy — is that true or just a myth? I'm a CS major with no econ background.",
+      "date": "2023-11-02",
+      "score": 58,
+      "comments": [
+        {"text": "Yes, Walsh's section is genuinely manageable. If you do the practice exams she posts and attend lecture, you'll get an A or B+. The material isn't that deep at the 100 level.", "score": 41},
+        {"text": "Easy is relative but it's definitely easier than CS classes. I'm a CS major and I used this as a mental break semester. Got an A without stressing much.", "score": 35},
+        {"text": "Watch out for Prof. Day's section — DO NOT accidentally register for that one. It's a completely different difficulty level. Walsh or anyone else is fine.", "score": 45}
+      ]
+    }
+  ]
+}

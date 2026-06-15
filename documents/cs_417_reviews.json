@@ -1,0 +1,65 @@
+{
+  "document_id": "cs_417_reviews",
+  "course_code": "198:417",
+  "course_name": "Operating Systems Design",
+  "department": "Computer Science",
+  "source": "rmp",
+  "source_url": "https://www.ratemyprofessors.com/school/825",
+  "professors": [
+    {
+      "name": "Prof. Brian Russell",
+      "reviews": [
+        {
+          "text": "CS 417 OS Design with Prof. Russell is the hardest class in the CS major. Period. You build a kernel from scratch over the entire semester in a team of 4. We implemented memory management, process scheduling, file systems, and a shell. It took 60+ hours per week during crunch periods. Russell is demanding and his feedback on code reviews is brutal but that's what makes the class so valuable. If you want to be a systems engineer, take this.",
+          "rating": 4.5,
+          "difficulty": 5.0,
+          "grade": "B+",
+          "semester": "Fall 2023",
+          "date": "2023-12-21",
+          "would_take_again": true,
+          "tags": ["Build a kernel", "Team project", "Most valuable CS class"]
+        },
+        {
+          "text": "I don't think I've ever worked harder on anything in college than CS 417. Prof. Russell is passionate about OS and it shows. His lectures on scheduling algorithms, virtual memory, and synchronization primitives are genuinely fascinating. The Weenix project is legendary — you implement a mini-Unix kernel. Your team composition determines a lot of your experience. Get good teammates early.",
+          "rating": 4.0,
+          "difficulty": 5.0,
+          "grade": "A-",
+          "semester": "Spring 2024",
+          "date": "2024-05-15",
+          "would_take_again": true,
+          "tags": ["Weenix project", "Team-dependent", "Legendary course"]
+        },
+        {
+          "text": "Dropped this class twice before finally passing. Not because Russell is unfair but because the workload is genuinely extreme. When you have other hard classes it's basically impossible to keep up. I finally took it in a light semester with no other upper-divs and got a B. Russell holds weekly design reviews which are graded and can be embarrassing if you haven't made progress. But they force accountability.",
+          "rating": 3.0,
+          "difficulty": 5.0,
+          "grade": "B",
+          "semester": "Fall 2022",
+          "date": "2022-12-22",
+          "would_take_again": true,
+          "tags": ["Take in light semester", "Design reviews", "Extreme workload"]
+        },
+        {
+          "text": "Russell has an old-school 'figure it out yourself' philosophy. He barely gives hints during office hours. The documentation for Weenix is also sparse intentionally. Some people thrive under this; I didn't. On the bright side, the class has amazing camraderie — everyone is suffering together. My team became close friends. The final demo week is stressful but memorable.",
+          "rating": 3.0,
+          "difficulty": 5.0,
+          "grade": "B-",
+          "semester": "Spring 2023",
+          "date": "2023-05-14",
+          "would_take_again": false,
+          "tags": ["Sparse documentation", "Strong community", "Final demo"]
+        },
+        {
+          "text": "Best CS class I've taken at Rutgers and I've taken 15 CS courses. Russell is a demanding but fair professor. The OS you build actually boots and runs real programs. When you see 'Hello World' run on the kernel you wrote from scratch, it's an incredible feeling. This class alone got me interviews at top tech companies. Do it.",
+          "rating": 5.0,
+          "difficulty": 5.0,
+          "grade": "A",
+          "semester": "Fall 2023",
+          "date": "2023-12-16",
+          "would_take_again": true,
+          "tags": ["Interview prep", "Real boots", "Best class ever"]
+        }
+      ]
+    }
+  ]
+}

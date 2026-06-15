@@ -1,0 +1,80 @@
+{
+  "document_id": "cs_352_reviews",
+  "course_code": "198:352",
+  "course_name": "Internet Technology",
+  "department": "Computer Science",
+  "source": "rmp",
+  "source_url": "https://www.ratemyprofessors.com/school/825",
+  "professors": [
+    {
+      "name": "Dr. Anita Patel",
+      "reviews": [
+        {
+          "text": "CS 352 Internet Technology with Dr. Patel is one of the most practically useful CS classes at Rutgers. You learn how the internet actually works — DNS, HTTP, TCP/IP, sockets, web servers, all of it. The assignments involve building real things: a web server, a DNS resolver, a basic router. Dr. Patel is very organized and always posts lecture notes beforehand. Exams are fair but require deep understanding of protocols.",
+          "rating": 5.0,
+          "difficulty": 3.5,
+          "grade": "A",
+          "semester": "Fall 2023",
+          "date": "2023-12-15",
+          "would_take_again": true,
+          "tags": ["Practical skills", "Well organized", "Build real things"]
+        },
+        {
+          "text": "Dr. Patel makes networking interesting which is no small feat. I was dreading this class but ended up really enjoying it. The socket programming assignments are the highlight — there's something satisfying about watching your server handle real HTTP requests. She gives partial credit on assignments generously. One downside: the midterm was way harder than expected.",
+          "rating": 4.5,
+          "difficulty": 4.0,
+          "grade": "B+",
+          "semester": "Spring 2024",
+          "date": "2024-05-08",
+          "would_take_again": true,
+          "tags": ["Socket programming", "Generous partial credit", "Hard midterm"]
+        },
+        {
+          "text": "Fair warning: the final project (building a mini CDN) is massive. Start it 3 weeks early or you will not finish. Dr. Patel is approachable and the TAs are great for debugging. The class teaches you things you'll use in every software job: REST APIs, HTTP headers, load balancing concepts. A lot of CS students take this for an elective and don't regret it.",
+          "rating": 4.0,
+          "difficulty": 4.0,
+          "grade": "A-",
+          "semester": "Fall 2022",
+          "date": "2022-12-18",
+          "would_take_again": true,
+          "tags": ["Big final project", "Career-relevant", "Start early"]
+        },
+        {
+          "text": "Honestly average professor. Patel reads off slides a lot and the lectures can feel dry. The assignments are where you actually learn. If you're self-motivated this class is great; if you need hand-holding you'll struggle. The textbook (Computer Networking by Kurose) is actually worth reading for this one. Exam questions come straight from it.",
+          "rating": 3.0,
+          "difficulty": 3.5,
+          "grade": "B",
+          "semester": "Spring 2023",
+          "date": "2023-05-09",
+          "would_take_again": false,
+          "tags": ["Reads slides", "Textbook-heavy", "Self-study required"]
+        }
+      ]
+    },
+    {
+      "name": "Prof. James Ortega",
+      "reviews": [
+        {
+          "text": "Prof. Ortega is a legend for CS 352. He has the ability to explain Wireshark packet captures in a way that's actually exciting. He lets you bring one page of notes to every exam. The assignments are more research-focused than coding-heavy compared to other sections. He also does a Wireshark lab that's genuinely one of the coolest things I've done in a CS class.",
+          "rating": 5.0,
+          "difficulty": 3.0,
+          "grade": "A",
+          "semester": "Fall 2023",
+          "date": "2023-12-19",
+          "would_take_again": true,
+          "tags": ["Wireshark labs", "One-page cheat sheet", "Engaging lectures"]
+        },
+        {
+          "text": "Ortega's 352 is a good balance of theory and hands-on work. He has interesting industry stories from his time at networking companies. Exams are hard but very fair — he never tricks you. The only downside is that office hours fill up fast and he doesn't do Zoom. Good class overall.",
+          "rating": 4.0,
+          "difficulty": 3.5,
+          "grade": "B+",
+          "semester": "Spring 2023",
+          "date": "2023-05-13",
+          "would_take_again": true,
+          "tags": ["Industry stories", "Fair exams", "Popular office hours"]
+        }
+      ]
+    }
+  ]
+}

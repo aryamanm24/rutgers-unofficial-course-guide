@@ -1,0 +1,80 @@
+{
+  "document_id": "cs_214_reviews",
+  "course_code": "198:214",
+  "course_name": "Systems Programming",
+  "department": "Computer Science",
+  "source": "rmp",
+  "source_url": "https://www.ratemyprofessors.com/school/825",
+  "professors": [
+    {
+      "name": "Prof. David Menendez",
+      "reviews": [
+        {
+          "text": "CS 214 with Menendez is no joke. This is the class that weeds out CS majors. You're coding in C the whole semester — pointers, memory management, system calls, all of it. The first assignment (implementing malloc) took me 40 hours. Menendez explains things clearly in lecture but the assignments require you to really dig into the material on your own. Office hours are your best friend. Pass the class and you'll feel like a real programmer.",
+          "rating": 4.0,
+          "difficulty": 5.0,
+          "grade": "B",
+          "semester": "Fall 2023",
+          "date": "2023-12-17",
+          "would_take_again": true,
+          "tags": ["Weed-out class", "Heavy C programming", "Worth it"]
+        },
+        {
+          "text": "One of the hardest courses at Rutgers but also one of the most valuable. Prof. Menendez really knows his stuff — he's worked in industry and brings that perspective to lectures. The malloc assignment is notorious but you learn so much from it. Valgrind becomes your best friend. Grading is strict: 1 memory leak = significant deductions. Start every assignment on day 1.",
+          "rating": 4.5,
+          "difficulty": 5.0,
+          "grade": "A-",
+          "semester": "Spring 2024",
+          "date": "2024-05-09",
+          "would_take_again": true,
+          "tags": ["Industry experience", "Valgrind required", "Start early"]
+        },
+        {
+          "text": "Failed this class the first time I took it. Not because the professor is bad — Menendez is actually excellent — but because I wasn't prepared for the leap from Java to C. The pointers alone destroyed me. Came back a semester later and passed with a B+. My advice: take it when you have no other hard classes, start assignments immediately, and attend every office hours session. The TAs for this class are also very good.",
+          "rating": 3.5,
+          "difficulty": 5.0,
+          "grade": "B+",
+          "semester": "Fall 2022",
+          "date": "2022-12-20",
+          "would_take_again": true,
+          "tags": ["High failure rate", "Strong TAs", "C is brutal"]
+        },
+        {
+          "text": "If you hate debugging you will hate this course. Everything breaks in C. I spent more time reading error messages and running gdb than I did writing code. That said, after this class I felt genuinely confident in lower-level programming. Menendez is knowledgeable and posts helpful resources. Exams are closed book and involve writing C code on paper which is brutal. Prepare for those specifically.",
+          "rating": 3.0,
+          "difficulty": 5.0,
+          "grade": "C+",
+          "semester": "Spring 2023",
+          "date": "2023-05-11",
+          "would_take_again": false,
+          "tags": ["Paper coding exams", "gdb required", "Mentally exhausting"]
+        },
+        {
+          "text": "Menendez curved the final by 10 points which saved many people. The course is tough but structured — you always know exactly what's expected. Assignments are clearly spec'd and test cases are given in advance. The shell project at the end of the semester was surprisingly fun once I got it working. CS 211 and 205 are strongly recommended before taking this.",
+          "rating": 4.0,
+          "difficulty": 4.5,
+          "grade": "A",
+          "semester": "Fall 2023",
+          "date": "2023-12-14",
+          "would_take_again": true,
+          "tags": ["Good curve", "Clear specs", "Prereqs matter"]
+        }
+      ]
+    },
+    {
+      "name": "Dr. Lily Chang",
+      "reviews": [
+        {
+          "text": "Took Dr. Chang's section of 214. She's much more lenient than Menendez in terms of assignment deadlines — she gives 48 hour extensions without question. But the material is just as hard. She does more live coding in class which helps. Exams are multiple choice + a coding portion done on a laptop which I preferred over handwritten code. Overall a good option if you need more flexibility.",
+          "rating": 4.0,
+          "difficulty": 4.0,
+          "grade": "B+",
+          "semester": "Spring 2024",
+          "date": "2024-05-14",
+          "would_take_again": true,
+          "tags": ["Flexible deadlines", "Live coding", "Laptop exams"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "document_id": "math_151_reviews",
+  "course_code": "640:151",
+  "course_name": "Calculus I for the Mathematical and Physical Sciences",
+  "department": "Mathematics",
+  "source": "rmp",
+  "source_url": "https://www.ratemyprofessors.com/school/825",
+  "professors": [
+    {
+      "name": "Dr. Robert Kim",
+      "reviews": [
+        {
+          "text": "Dr. Kim is the best math professor I've had. He explains limits, derivatives, and integrals with visual intuition before diving into formal definitions. He uses Desmos in class to show graphs dynamically. His exams are very similar to the homework problems so if you do all the homework you'll do well. He also posts video solutions to all practice exams. A true gem in the math department.",
+          "rating": 5.0,
+          "difficulty": 3.0,
+          "grade": "A",
+          "semester": "Fall 2023",
+          "date": "2023-12-18",
+          "would_take_again": true,
+          "tags": ["Visual teaching", "Video solutions", "Fair exams"]
+        },
+        {
+          "text": "Took Calc 1 with Dr. Kim after failing it with another professor. The difference was night and day. He explains the WHY behind every formula, not just how to use it. His office hours run long because he never rushes students. One complaint: his online homework on WeBWorK has some bugs — a few problems have wrong answers. Email him and he'll give you credit.",
+          "rating": 4.5,
+          "difficulty": 3.0,
+          "grade": "A-",
+          "semester": "Spring 2024",
+          "date": "2024-05-10",
+          "would_take_again": true,
+          "tags": ["Conceptual focus", "Long office hours", "WeBWorK bugs"]
+        },
+        {
+          "text": "Kim is good but his lectures move fast. If you're not strong in precalc you'll fall behind by week 3 when related rates come up. He does make himself available though and his TAs are better than average. The class has 3 midterms and a final — the curve on midterms is usually generous (average goes from ~60 to B-). Final exam determines your grade a lot.",
+          "rating": 4.0,
+          "difficulty": 3.5,
+          "grade": "B",
+          "semester": "Fall 2022",
+          "date": "2022-12-21",
+          "would_take_again": true,
+          "tags": ["Good curve", "Precalc prereq important", "Final is weighted heavily"]
+        }
+      ]
+    },
+    {
+      "name": "Dr. Patricia Novak",
+      "reviews": [
+        {
+          "text": "Dr. Novak is extremely rigorous. She teaches Calc 1 with a real analysis flavor — lots of epsilon-delta proofs that most other sections don't cover. If you want to go into pure math or grad school, this is the section to take. If you just need Calc 1 to fulfill requirements, take someone else. She has no curve and the exams are very hard.",
+          "rating": 3.0,
+          "difficulty": 5.0,
+          "grade": "B-",
+          "semester": "Spring 2023",
+          "date": "2023-05-10",
+          "would_take_again": false,
+          "tags": ["Proof-heavy", "No curve", "For math majors only"]
+        },
+        {
+          "text": "Took this for the rigor since I'm a math major. Novak is outstanding if you want depth. She assigns Rudin problems as optional enrichment. Lectures are dense but worth attending — her proofs are elegant. The class average is a C+ which scared me but I studied consistently and got an A. Don't take this casually.",
+          "rating": 5.0,
+          "difficulty": 5.0,
+          "grade": "A",
+          "semester": "Fall 2023",
+          "date": "2023-12-20",
+          "would_take_again": true,
+          "tags": ["Rigorous proofs", "Math major focused", "High study commitment"]
+        }
+      ]
+    },
+    {
+      "name": "Prof. Tomás Reyes",
+      "reviews": [
+        {
+          "text": "Prof. Reyes is the chill option for Calc 1. He gives weekly quizzes instead of big midterms which relieves pressure. His teaching style is straightforward — no fancy visualizations but clear and methodical. Most students end up with a B or better. His exams are very similar to the WebAssign homework. Easy to get help from him because his office hours are rarely crowded.",
+          "rating": 4.0,
+          "difficulty": 2.5,
+          "grade": "A",
+          "semester": "Spring 2024",
+          "date": "2024-05-13",
+          "would_take_again": true,
+          "tags": ["Weekly quizzes", "Chill vibe", "Uncrowded office hours"]
+        }
+      ]
+    }
+  ]
+}

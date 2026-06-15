@@ -1,0 +1,60 @@
+{
+  "document_id": "cs_205_reviews",
+  "course_code": "198:205",
+  "course_name": "Introduction to Discrete Structures I",
+  "department": "Computer Science",
+  "source": "rmp",
+  "source_url": "https://www.ratemyprofessors.com/school/825",
+  "professors": [
+    {
+      "name": "Dr. Nathan Brooks",
+      "reviews": [
+        {
+          "text": "Discrete Math with Dr. Brooks is the first truly proof-based class for most CS students. He covers logic, sets, functions, induction, graph theory, and combinatorics. The hardest part is learning to think like a mathematician. His lecture pace is good and he answers questions during class. Homework is weekly and proof-heavy. Grading of proofs is subjective but he explains his reasoning.",
+          "rating": 4.0,
+          "difficulty": 4.0,
+          "grade": "B+",
+          "semester": "Fall 2023",
+          "date": "2023-12-16",
+          "would_take_again": true,
+          "tags": ["Proof-based", "Subjective grading", "Math thinking required"]
+        },
+        {
+          "text": "CS 205 with Brooks changed my approach to problem solving. Before this class I coded by trial and error. After learning mathematical induction and proof by contradiction, I think more rigorously. Brooks is patient with students who struggle with proofs. He offers proof workshops outside of office hours. The graph theory section at the end is particularly relevant for algorithms.",
+          "rating": 4.5,
+          "difficulty": 4.0,
+          "grade": "A-",
+          "semester": "Spring 2024",
+          "date": "2024-05-09",
+          "would_take_again": true,
+          "tags": ["Mathematical thinking", "Proof workshops", "Graph theory useful"]
+        },
+        {
+          "text": "Difficult but necessary. If you breeze through 205 you'll have an easy time in Algorithms (CS 344). If you struggle like I did, take the time to really understand induction and proof techniques before the final. Brooks gives partial credit on homework which helps. His exams have 4-5 proof questions and 2-3 computation questions.",
+          "rating": 3.5,
+          "difficulty": 4.5,
+          "grade": "B",
+          "semester": "Fall 2022",
+          "date": "2022-12-17",
+          "would_take_again": true,
+          "tags": ["Prereq for Algorithms", "Partial credit", "Mixed exam format"]
+        }
+      ]
+    },
+    {
+      "name": "Prof. Vanessa Rodriguez",
+      "reviews": [
+        {
+          "text": "Prof. Rodriguez is a better lecturer than Brooks in my opinion. She uses visual aids for set theory and graph theory that make abstract concepts concrete. Her exams are slightly easier — more computation and less hard proofs. If you're scared of proofs, her section is more forgiving while still covering all the material. She drops the lowest homework grade.",
+          "rating": 4.5,
+          "difficulty": 3.5,
+          "grade": "A",
+          "semester": "Spring 2023",
+          "date": "2023-05-10",
+          "would_take_again": true,
+          "tags": ["Visual aids", "Computation-friendly", "Drops lowest HW"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "document_id": "math_250_reviews",
+  "course_code": "640:250",
+  "course_name": "Linear Algebra",
+  "department": "Mathematics",
+  "source": "rmp",
+  "source_url": "https://www.ratemyprofessors.com/school/825",
+  "professors": [
+    {
+      "name": "Dr. Lisa Torres",
+      "reviews": [
+        {
+          "text": "Linear Algebra with Dr. Torres changed how I think about math. She connects vectors, matrices, and linear transformations to real applications — image compression, Google PageRank, machine learning. Her exams are proof-based but she teaches you exactly what kinds of proofs to expect. Best professor in the math department hands down. Take her section if you can.",
+          "rating": 5.0,
+          "difficulty": 4.0,
+          "grade": "A",
+          "semester": "Fall 2023",
+          "date": "2023-12-22",
+          "would_take_again": true,
+          "tags": ["Real applications", "Proof-based exams", "Best professor"]
+        },
+        {
+          "text": "Dr. Torres is phenomenal for linear algebra. She uses 3Blue1Brown style geometric intuitions to explain eigenvalues and transformations. The homework is from the textbook and some problems are really hard. But she gives tons of partial credit on exams. The final involves a take-home component where you prove theorems — unusual but I liked it.",
+          "rating": 5.0,
+          "difficulty": 3.5,
+          "grade": "A",
+          "semester": "Spring 2024",
+          "date": "2024-05-09",
+          "would_take_again": true,
+          "tags": ["Geometric intuition", "Take-home final component", "Partial credit"]
+        },
+        {
+          "text": "Honestly linear algebra felt abstract and pointless to me until this class. Torres makes it click. The class moves at a decent pace. If you miss a lecture the material gets confusing fast — this is not the class to skip. She does allow a cheat sheet for exams which is a lifesaver. Grade is 30% homework, 40% midterms, 30% final.",
+          "rating": 4.0,
+          "difficulty": 3.5,
+          "grade": "B+",
+          "semester": "Fall 2022",
+          "date": "2022-12-20",
+          "would_take_again": true,
+          "tags": ["Don't skip", "Cheat sheet allowed", "Good grade distribution"]
+        }
+      ]
+    },
+    {
+      "name": "Prof. Andrew Fischer",
+      "reviews": [
+        {
+          "text": "Fischer is mediocre for linear algebra. He's clearly smart but struggles to explain concepts clearly to undergrads. His exams are straightforward — mostly computation, very little proof. Good if you just need to pass; bad if you want to actually understand the material. Textbook is the main resource — Gilbert Strang's book is great and you'll use that more than lecture.",
+          "rating": 2.5,
+          "difficulty": 2.5,
+          "grade": "B",
+          "semester": "Spring 2023",
+          "date": "2023-05-15",
+          "would_take_again": false,
+          "tags": ["Computation-focused", "Lecture not useful", "Strang textbook recommended"]
+        },
+        {
+          "text": "Fischer is underrated. Yeah his lectures are dry but his study guides are incredibly detailed. Follow the study guide and you'll do fine. Exams are fair and very predictable. If you use a TI-84 calculator effectively you can do well on the computational parts. He does extra review sessions before each exam which are worth attending.",
+          "rating": 3.5,
+          "difficulty": 2.5,
+          "grade": "A-",
+          "semester": "Fall 2023",
+          "date": "2023-12-15",
+          "would_take_again": true,
+          "tags": ["Detailed study guides", "Predictable exams", "Calculator helpful"]
+        }
+      ]
+    }
+  ]
+}

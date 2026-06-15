@@ -18,3 +18,8 @@ chroma/
 
 # macOS
 .DS_Store
+.env
+.venv/
+chroma_db/
+__pycache__/
+*.pkl

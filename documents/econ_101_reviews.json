@@ -1,0 +1,60 @@
+{
+  "document_id": "econ_101_reviews",
+  "course_code": "220:101",
+  "course_name": "Introduction to Microeconomics",
+  "department": "Economics",
+  "source": "rmp",
+  "source_url": "https://www.ratemyprofessors.com/school/825",
+  "professors": [
+    {
+      "name": "Dr. Emma Walsh",
+      "reviews": [
+        {
+          "text": "Dr. Walsh makes econ actually enjoyable. She uses real-world examples — she referenced the Netflix pricing strategy to explain price discrimination and it clicked instantly. Exams are multiple choice plus 2 free-response questions. She posts practice exams that are very representative of the real thing. Class participation counts for 5% of your grade, which helps. One of the best Econ professors at Rutgers.",
+          "rating": 5.0,
+          "difficulty": 2.5,
+          "grade": "A",
+          "semester": "Fall 2023",
+          "date": "2023-12-16",
+          "would_take_again": true,
+          "tags": ["Real-world examples", "Practice exams available", "Participation grade"]
+        },
+        {
+          "text": "Econ 101 with Walsh is a genuinely easy A if you keep up with the readings and attend lecture. The material isn't that complicated at the 100 level — supply and demand, elasticity, market structures. Walsh explains it clearly and is funny in class. The midterm had one trick question about consumer surplus that threw everyone off. Curve is modest (5 points).",
+          "rating": 4.5,
+          "difficulty": 2.0,
+          "grade": "A",
+          "semester": "Spring 2024",
+          "date": "2024-05-10",
+          "would_take_again": true,
+          "tags": ["Easy A", "Funny professor", "Light reading load"]
+        },
+        {
+          "text": "Decent class, average professor. Walsh knows her material but lectures can feel repetitive. The class has no group projects which I appreciated. If you want to understand basic economics concepts this is a good intro. The textbook is expensive ($200+) but you can find a PDF online — the professor doesn't check which edition you use.",
+          "rating": 3.5,
+          "difficulty": 2.0,
+          "grade": "A-",
+          "semester": "Fall 2022",
+          "date": "2022-12-18",
+          "would_take_again": true,
+          "tags": ["No group projects", "Textbook expensive", "Repetitive lectures"]
+        }
+      ]
+    },
+    {
+      "name": "Prof. Christopher Day",
+      "reviews": [
+        {
+          "text": "Prof. Day is the hardest Econ 101 professor. He teaches it like a 300-level course with calculus and formal proofs of supply/demand curves. If you want the easy version of Econ 101, do NOT take his section. If you're an Econ major who wants a solid foundation, take him. His tests require calculations that most intro classes skip. Very knowledgeable but not ideal for non-majors.",
+          "rating": 3.0,
+          "difficulty": 4.5,
+          "grade": "B",
+          "semester": "Spring 2023",
+          "date": "2023-05-11",
+          "would_take_again": false,
+          "tags": ["Math-heavy intro", "Not for non-majors", "Solid foundation"]
+        }
+      ]
+    }
+  ]
+}

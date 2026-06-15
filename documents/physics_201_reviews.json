@@ -1,0 +1,70 @@
+{
+  "document_id": "physics_201_reviews",
+  "course_code": "750:201",
+  "course_name": "General Physics",
+  "department": "Physics and Astronomy",
+  "source": "rmp",
+  "source_url": "https://www.ratemyprofessors.com/school/825",
+  "professors": [
+    {
+      "name": "Dr. James Miller",
+      "reviews": [
+        {
+          "text": "Physics 201 with Dr. Miller is a rite of passage at Rutgers. Mechanics, kinematics, energy, rotational motion, waves — it covers a ton. Miller is a good lecturer but the course is hard regardless of who teaches it. The iClicker questions in lecture count toward your grade which forces attendance. Lab reports are time-consuming. Start them the day they're assigned.",
+          "rating": 3.5,
+          "difficulty": 4.5,
+          "grade": "B",
+          "semester": "Fall 2023",
+          "date": "2023-12-17",
+          "would_take_again": true,
+          "tags": ["iClicker required", "Lab reports", "Rite of passage"]
+        },
+        {
+          "text": "Miller is incredibly knowledgeable but his exams are notoriously hard. The class average on exams is usually 55-65% and he curves to a B. Problems require you to apply concepts in unfamiliar situations — not just plug into formulas. The recitation section is where most real learning happens. The TA in my recitation was better at explaining than Miller himself.",
+          "rating": 3.0,
+          "difficulty": 5.0,
+          "grade": "B-",
+          "semester": "Spring 2024",
+          "date": "2024-05-12",
+          "would_take_again": false,
+          "tags": ["Hard exams", "Big curve", "Recitation is key"]
+        },
+        {
+          "text": "If you want to do well in Physics 201 you need to do ALL the practice problems from the textbook. I mean all of them. Miller tests on concepts but you need to have done hundreds of problems to recognize the patterns. His office hours are very helpful for concept clarification. The WebAssign online homework is annoying but forces you to stay current.",
+          "rating": 3.5,
+          "difficulty": 4.5,
+          "grade": "B+",
+          "semester": "Fall 2022",
+          "date": "2022-12-19",
+          "would_take_again": true,
+          "tags": ["WebAssign homework", "Practice problems crucial", "Pattern recognition"]
+        }
+      ]
+    },
+    {
+      "name": "Dr. Priya Sharma",
+      "reviews": [
+        {
+          "text": "Dr. Sharma is the best physics professor I've had. She has a gift for making Newton's laws feel intuitive. Her demos in class are memorable — the collision cart demo for momentum was eye-opening. She allows a 3x5 note card for each exam. Her curve is generous (class avg exam score around 62, curves to B/B+). Highly recommend.",
+          "rating": 5.0,
+          "difficulty": 3.5,
+          "grade": "A-",
+          "semester": "Fall 2023",
+          "date": "2023-12-23",
+          "would_take_again": true,
+          "tags": ["Memorable demos", "Note card allowed", "Generous curve"]
+        },
+        {
+          "text": "Sharma is fantastic. Very patient, explains the same concept multiple ways if students don't get it the first time. The class still has group lab reports which I hate, but the rest of the format is fair. If you can get into her section, do it. She's way easier than Miller and you learn just as much. Only downside: her section fills up instantly during registration.",
+          "rating": 5.0,
+          "difficulty": 3.0,
+          "grade": "A",
+          "semester": "Spring 2024",
+          "date": "2024-05-15",
+          "would_take_again": true,
+          "tags": ["Multiple explanations", "Fills up fast", "Group labs"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "document_id": "cs_440_reviews",
+  "course_code": "198:440",
+  "course_name": "Introduction to Artificial Intelligence",
+  "department": "Computer Science",
+  "source": "rmp",
+  "source_url": "https://www.ratemyprofessors.com/school/825",
+  "professors": [
+    {
+      "name": "Dr. Elena Vasquez",
+      "reviews": [
+        {
+          "text": "CS 440 AI with Dr. Vasquez is the most interesting upper-div CS class I took at Rutgers. She covers classical AI (search, CSPs, Bayesian networks, MDPs) AND modern ML. The assignments involve implementing A* search, minimax for game AI, and a basic neural network from scratch. Vasquez is enthusiastic and clearly loves the field. Exams are challenging and require you to trace through algorithms by hand.",
+          "rating": 5.0,
+          "difficulty": 4.0,
+          "grade": "A",
+          "semester": "Fall 2023",
+          "date": "2023-12-19",
+          "would_take_again": true,
+          "tags": ["Classical and modern AI", "Algorithm tracing exams", "Enthusiastic professor"]
+        },
+        {
+          "text": "Really enjoyed this class. Dr. Vasquez teaches both the theoretical foundations and practical implementations. The Pacman project series (taken from Berkeley's AI course) is fun and a great way to learn search algorithms. She uses a mix of lecture and discussion which keeps things engaging. The midterm covered probability and Bayes nets heavily so review that thoroughly.",
+          "rating": 4.5,
+          "difficulty": 3.5,
+          "grade": "A-",
+          "semester": "Spring 2024",
+          "date": "2024-05-11",
+          "would_take_again": true,
+          "tags": ["Pacman projects", "Probability-heavy midterm", "Good discussions"]
+        },
+        {
+          "text": "If you've done any ML or AI online you might find the first half of this course slow — it focuses on classical search and planning which is less glamorous than neural networks. The second half covers supervised learning, clustering, and neural nets and is much more exciting. Vasquez doesn't allow collaboration on assignments so be ready to work alone. Projects are autograded.",
+          "rating": 3.5,
+          "difficulty": 3.5,
+          "grade": "B+",
+          "semester": "Fall 2022",
+          "date": "2022-12-17",
+          "would_take_again": true,
+          "tags": ["Classical AI first half", "Solo work", "Autograded projects"]
+        },
+        {
+          "text": "CS 440 is a prerequisite you'll need to check off if you want to take the grad-level ML courses. Vasquez is good but the course doesn't go as deep as I'd like into modern deep learning. That said the assignments are well-designed and you come out with a solid understanding of AI fundamentals. The final project lets you pick any AI topic which is cool.",
+          "rating": 4.0,
+          "difficulty": 3.5,
+          "grade": "B+",
+          "semester": "Spring 2023",
+          "date": "2023-05-16",
+          "would_take_again": true,
+          "tags": ["Grad school prereq", "Open final project", "Solid fundamentals"]
+        }
+      ]
+    },
+    {
+      "name": "Prof. Samuel Park",
+      "reviews": [
+        {
+          "text": "Took AI with Prof. Park. He focuses heavily on probabilistic AI and less on neural networks. The assignments are more math-heavy than Vasquez's section. If you're comfortable with probability and linear algebra this is actually a great section. He grades harshly but gives excellent feedback. The exams are open-note which helps with the complex formulas.",
+          "rating": 4.0,
+          "difficulty": 4.5,
+          "grade": "B",
+          "semester": "Fall 2023",
+          "date": "2023-12-23",
+          "would_take_again": true,
+          "tags": ["Math-heavy", "Open-note exams", "Good feedback"]
+        }
+      ]
+    }
+  ]
+}

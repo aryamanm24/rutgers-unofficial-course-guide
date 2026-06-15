@@ -1,0 +1,100 @@
+{
+  "document_id": "cs_111_reviews",
+  "course_code": "198:111",
+  "course_name": "Introduction to Computer Science",
+  "department": "Computer Science",
+  "source": "rmp",
+  "source_url": "https://www.ratemyprofessors.com/school/825",
+  "professors": [
+    {
+      "name": "Dr. Sarah Chen",
+      "reviews": [
+        {
+          "text": "Dr. Chen is the best intro CS professor I've had. She uses real-world examples to make abstract concepts like recursion and object-oriented programming click. The labs are challenging but very doable if you attend lecture. Office hours get packed before exams so show up 30 minutes early. Grading is fair and she drops the lowest homework grade.",
+          "rating": 5.0,
+          "difficulty": 3.0,
+          "grade": "A",
+          "semester": "Fall 2023",
+          "date": "2023-12-20",
+          "would_take_again": true,
+          "tags": ["Amazing lectures", "Caring", "Lots of homework"]
+        },
+        {
+          "text": "Took CS 111 with Dr. Chen in the fall. The class uses Java and covers all the fundamentals: variables, loops, arrays, classes, recursion, and file I/O. Two programming assignments per week which sounds like a lot but they're short. Midterm is multiple choice and short answer. Final project is a mini-game in Java which was honestly pretty fun. Curve at the end is usually around 5-8 points.",
+          "rating": 4.5,
+          "difficulty": 3.5,
+          "grade": "B+",
+          "semester": "Fall 2023",
+          "date": "2023-12-18",
+          "would_take_again": true,
+          "tags": ["Project-based", "Clear grader", "Get ready to read"]
+        },
+        {
+          "text": "Not gonna lie, the class is harder than the name suggests. It moved super fast — we hit recursion by week 5 and I was totally lost. Dr. Chen does hold extra review sessions before each exam though, and the TAs are helpful during recitation. My advice: don't skip lecture, ever. I skipped twice and completely missed a major concept. Still gave 4 stars because she clearly cares about students.",
+          "rating": 4.0,
+          "difficulty": 4.0,
+          "grade": "B",
+          "semester": "Spring 2024",
+          "date": "2024-05-10",
+          "would_take_again": true,
+          "tags": ["Fast-paced", "Helpful TAs", "Attendance matters"]
+        },
+        {
+          "text": "Dr. Chen is very approachable and responds to emails within a few hours. She makes time for students outside of scheduled office hours too. The autograder is strict — it'll deduct points for missing a single space in output. Read the assignment specs VERY carefully. Tests are open-note which helps. Overall a great experience for someone who had zero coding background.",
+          "rating": 5.0,
+          "difficulty": 2.5,
+          "grade": "A",
+          "semester": "Spring 2024",
+          "date": "2024-05-12",
+          "would_take_again": true,
+          "tags": ["Open-note tests", "Responsive", "Beginner-friendly"]
+        },
+        {
+          "text": "CS 111 with Dr. Chen was a mixed bag. I came in expecting something easy and got surprised by how much you have to debug on your own. The course teaches you to think, not just copy code. That frustrated me at first but I realized by the end that I actually learned a ton. The TA recitation sections are mandatory and genuinely useful. Strongly recommend starting assignments early — there's no extra time if the autograder is down.",
+          "rating": 4.0,
+          "difficulty": 3.5,
+          "grade": "A-",
+          "semester": "Fall 2022",
+          "date": "2022-12-16",
+          "would_take_again": true,
+          "tags": ["Problem-solving focus", "Mandatory recitation", "Start early"]
+        },
+        {
+          "text": "Worst experience of my freshman year. Dr. Chen may be nice but the workload for a 100-level class is insane. I had two labs, one lecture, and a recitation every week plus 2 assignments. Combined with my other classes I almost failed. The autograder took forever to grade and sometimes gave wrong scores that she refused to fix quickly. Would not recommend if you have a heavy courseload.",
+          "rating": 2.0,
+          "difficulty": 5.0,
+          "grade": "C+",
+          "semester": "Fall 2022",
+          "date": "2022-12-19",
+          "would_take_again": false,
+          "tags": ["Heavy workload", "Autograder issues", "Not for heavy courseloads"]
+        }
+      ]
+    },
+    {
+      "name": "Prof. Marcus Webb",
+      "reviews": [
+        {
+          "text": "Webb teaches CS 111 in a very no-nonsense way. He posts all slides before class and records lectures. The exams are tough — he writes his own questions and doesn't recycle old ones. He doesn't curve much (maybe 3 points tops) so you really have to earn your grade. That said, his explanations during lecture are incredibly clear and he has a talent for breaking down complex ideas step by step.",
+          "rating": 3.5,
+          "difficulty": 4.5,
+          "grade": "B-",
+          "semester": "Spring 2023",
+          "date": "2023-05-08",
+          "would_take_again": false,
+          "tags": ["Clear explanations", "Hard exams", "Recorded lectures"]
+        },
+        {
+          "text": "Prof. Webb is demanding but fair. He gave us the grading rubric for every assignment upfront which I really appreciated. Homework is submitted through GitHub which is actually great practice for real software engineering. Exams have a programming component on Codio which is stressful but simulates real coding under pressure. I learned more in this class than in most 300-level courses.",
+          "rating": 4.0,
+          "difficulty": 4.5,
+          "grade": "A-",
+          "semester": "Fall 2023",
+          "date": "2023-12-22",
+          "would_take_again": true,
+          "tags": ["GitHub workflow", "Demanding but fair", "Real-world skills"]
+        }
+      ]
+    }
+  ]
+}
